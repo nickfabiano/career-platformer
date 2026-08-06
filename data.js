@@ -88,7 +88,7 @@ const CAREER = {
       theme: {
         skyTop: "#3f51b5", skyBottom: "#9fa8da",
         far: "#4a4a6a", mid: "#33334d", ground: "#2b2b3d", groundTop: "#5c6bc0",
-        deco: "castle",
+        deco: "wallstreet",
       },
       narration: [
         "The castle level. I shape AI strategy for digital assistants reaching nearly 100 million customers (4M monthly active users), keeping a large cross-functional org aligned.",
