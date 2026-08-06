@@ -502,7 +502,7 @@
     if (secs.length !== zones.length) return;
     const vh = window.innerHeight;
     docMap = secs.map((el, i) => ({
-      doc: Math.max(0, el.offsetTop - vh * 0.8),
+      doc: Math.max(0, el.offsetTop - vh * 0.25),
       world: zones[i].start,
     }));
     const maxScroll = document.documentElement.scrollHeight - vh;
