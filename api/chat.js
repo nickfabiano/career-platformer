@@ -1,7 +1,7 @@
 // Digital twin endpoint — calls Claude via OpenRouter (OpenAI-compatible API).
 // Requires OPENROUTER_API_KEY in the environment (Vercel env var or .env).
 
-const MODEL = "anthropic/claude-opus-4.6"; // pick any Claude model available on OpenRouter
+const MODEL = "anthropic/claude-sonnet-5"; // pick any Claude model available on OpenRouter
 
 // Full career context for the twin (aggregated from resume + LinkedIn).
 const CAREER_CONTEXT = `
