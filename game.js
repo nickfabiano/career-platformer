@@ -50,28 +50,30 @@
     return x - Math.floor(x);
   }
 
-  // ---- Character sprite (placeholder look — edit PALETTE/FRAMES to match Nick) ----
+  // ---- Character sprite: Nick — dark side-swept hair, round glasses,
+  // dark blazer over cream tee (his signature look) ----
   const PALETTE = {
-    H: "#4e342e", // hair
-    S: "#f2c9a0", // skin
-    E: "#222222", // eyes
-    B: "#4a90d9", // shirt (blue button-down)
-    N: "#2f3640", // pants
-    K: "#3e2723", // shoes
+    H: "#3a2a1e", // dark brown hair
+    S: "#f5d3b3", // fair skin
+    G: "#23232b", // glasses frames
+    J: "#14141f", // blazer
+    W: "#f4efe6", // cream tee
+    N: "#2c2c38", // dark pants
+    K: "#111111", // black shoes
   };
   const HEAD = [
     "....HHHH....",
     "...HHHHHH...",
-    "...SSSSSS...",
-    "...SESSES...",
+    "..HSSSSSSH..",
+    "..GGGSSGGG..",
     "...SSSSSS...",
     "....SSSS....",
   ];
   const TORSO = [
-    "...BBBBBB...",
-    "..SBBBBBBS..",
-    "..SBBBBBBS..",
-    "...BBBBBB...",
+    "...JWWWWJ...",
+    "..SJWWWWJS..",
+    "..SJWWWWJS..",
+    "...JWWWWJ...",
     "...NNNNNN...",
     "...NNNNNN...",
   ];
