@@ -1,0 +1,10 @@
+{
+  "name": "career-platformer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Nick Fabiano's career as a scroll-driven pixel platformer, with a Claude-powered digital twin.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nick Fabiano — Career: The Game</title>
+  <meta name="description" content="Nick Fabiano's career as a scrollable platformer. Click the character to chat with his digital twin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed game canvas: the world renders here, driven by scroll -->
+  <canvas id="game" aria-label="Pixel-art platformer of Nick Fabiano's career. Scroll to advance."></canvas>
+
+  <!-- HUD -->
+  <header class="hud">
+    <div class="hud-left">
+      <div class="hud-name">NICK FABIANO</div>
+      <div class="hud-world" id="hud-world">WORLD 1-1</div>
+    </div>
+    <div class="hud-right">
+      <a class="hud-btn" href="#resume">SKIP TO RESUME ⏩</a>
+      <button class="hud-btn hud-chat" id="hud-chat-btn">💬 ASK MY TWIN</button>
+    </div>
+  </header>
+
+  <!-- Scrollable narration column (the "story text above the gameplay") -->
+  <main id="story">
+    <section class="title-screen">
+      <h1>NICK FABIANO</h1>
+      <p class="subtitle">CAREER: THE GAME</p>
+      <p class="press-start">▼ SCROLL TO START ▼</p>
+      <p class="hint">click the character any time to talk to my digital twin</p>
+    </section>
+    <!-- Level sections are injected here by game.js from data.js -->
+    <section class="resume-section" id="resume">
+      <h2>PLAIN-TEXT MODE</h2>
+      <p>Prefer the no-frills version? <a href="https://www.linkedin.com/in/nickfabiano" target="_blank" rel="noopener">LinkedIn ↗</a> · <a href="mailto:nicholas.fabiano2@gmail.com">Email me</a></p>
+    </section>
+  </main>
+
+  <!-- Digital twin chat panel -->
+  <aside class="chat-panel" id="chat-panel" aria-hidden="true">
+    <div class="chat-header">
+      <div class="chat-title">
+        <span class="chat-avatar">🕹️</span>
+        <div>
+          <div class="chat-name">Nick's Digital Twin</div>
+          <div class="chat-status" id="chat-context">viewing: World 1-1</div>
+        </div>
+      </div>
+      <button class="chat-close" id="chat-close" aria-label="Close chat">✕</button>
+    </div>
+    <div class="chat-messages" id="chat-messages">
+      <div class="msg msg-bot">Hey, I'm Nick's digital twin. Ask me anything — about the role you're currently scrolling past, or my career in general.</div>
+    </div>
+    <form class="chat-input-row" id="chat-form">
+      <input type="text" id="chat-input" placeholder="Ask me anything..." autocomplete="off" maxlength="500" />
+      <button type="submit" id="chat-send">▶</button>
+    </form>
+  </aside>
+
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+  <script src="chat.js"></script>
+</body>
+</html>
