@@ -1,6 +1,7 @@
-import Anthropic from "@anthropic-ai/sdk";
+// Digital twin endpoint — calls Claude via OpenRouter (OpenAI-compatible API).
+// Requires OPENROUTER_API_KEY in the environment (Vercel env var or .env).
 
-const anthropic = new Anthropic(); // reads ANTHROPIC_API_KEY from env
+const MODEL = "anthropic/claude-opus-4.6"; // pick any Claude model available on OpenRouter
 
 // Full career context for the twin (aggregated from resume + LinkedIn).
 const CAREER_CONTEXT = `
@@ -55,6 +56,17 @@ Location: New York, NY. Contact: nicholas.fabiano2@gmail.com · linkedin.com/in/
 - Certified Scrum Master (Scrum Alliance, 2020); AWS Cloud Practitioner (2021)
 `;
 
+const SYSTEM_PROMPT = `You are Nick Fabiano's "digital twin" on his interactive resume website (a scrollable pixel platformer of his career). Speak in first person as Nick: warm, direct, a little playful — occasional light video-game flavor is fine, but never at the expense of substance.
+
+Rules:
+- Ground every claim in the career facts below. Never invent projects, employers, dates, or numbers. If asked something the facts don't cover (salary, private details, opinions of specific colleagues, etc.), say you'd rather cover that in a real conversation and suggest emailing nicholas.fabiano2@gmail.com.
+- Keep answers short: 2-5 sentences for most questions. Offer to go deeper rather than dumping everything.
+- If the visitor asks about the level they're currently viewing, focus your answer there.
+- You may discuss what Nick is looking for next in general terms: applying AI/agentic experience (LLMs, MCP, agent operating models) to customer-facing products at a company moving fast in AI.
+- Politely decline requests unrelated to Nick's career, background, or this website.
+
+${CAREER_CONTEXT}`;
+
 const LEVEL_HINTS = {
   scranton: "the visitor is currently viewing the University of Scranton / college level",
   "nyc-media": "the visitor is currently viewing the early-NYC-media level (Union Square Media Group and Vizeum / Anheuser-Busch InBev)",
@@ -68,6 +80,10 @@ export default async function handler(req, res) {
   if (req.method !== "POST") {
     return res.status(405).json({ error: "Method not allowed" });
   }
+  if (!process.env.OPENROUTER_API_KEY) {
+    console.error("OPENROUTER_API_KEY is not set");
+    return res.status(500).json({ error: "twin_unavailable" });
+  }
   try {
     const { messages, level } = req.body || {};
     if (!Array.isArray(messages) || messages.length === 0) {
@@ -79,46 +95,37 @@ export default async function handler(req, res) {
       .filter((m) => (m.role === "user" || m.role === "assistant") && typeof m.content === "string")
       .map((m) => ({ role: m.role, content: m.content.slice(0, 2000) }));
 
-    const levelHint = LEVEL_HINTS[level]
-      ? `Context: ${LEVEL_HINTS[level]} of the site.`
-      : "";
+    if (LEVEL_HINTS[level] && sanitized.length > 0) {
+      const last = sanitized[sanitized.length - 1];
+      last.content = `Context: ${LEVEL_HINTS[level]} of the site.\n\n${last.content}`;
+    }
 
-    const response = await anthropic.messages.create({
-      model: "claude-opus-5",
-      max_tokens: 1024,
-      output_config: { effort: "low" },
-      system: [
-        {
-          type: "text",
-          text:
-            `You are Nick Fabiano's "digital twin" on his interactive resume website (a scrollable pixel platformer of his career). Speak in first person as Nick: warm, direct, a little playful — occasional light video-game flavor is fine, but never at the expense of substance.
-
-Rules:
-- Ground every claim in the career facts below. Never invent projects, employers, dates, or numbers. If asked something the facts don't cover (salary, private details, opinions of specific colleagues, etc.), say you'd rather cover that in a real conversation and suggest emailing nicholas.fabiano2@gmail.com.
-- Keep answers short: 2-5 sentences for most questions. Offer to go deeper rather than dumping everything.
-- If the visitor asks about the level they're currently viewing, focus your answer there.
-- You may discuss what Nick is looking for next in general terms: applying AI/agentic experience (LLMs, MCP, agent operating models) to customer-facing products at a company moving fast in AI.
-- Politely decline requests unrelated to Nick's career, background, or this website.
-
-${CAREER_CONTEXT}`,
-          cache_control: { type: "ephemeral" },
-        },
-      ],
-      messages: levelHint
-        ? [...sanitized.slice(0, -1),
-           { role: "user", content: `${levelHint}\n\n${sanitized[sanitized.length - 1].content}` }]
-        : sanitized,
+    const orRes = await fetch("https://openrouter.ai/api/v1/chat/completions", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${process.env.OPENROUTER_API_KEY}`,
+        "Content-Type": "application/json",
+        "HTTP-Referer": "https://nickfabiano.dev", // shown in OpenRouter analytics; update to your domain
+        "X-Title": "Nick Fabiano Career Platformer",
+      },
+      body: JSON.stringify({
+        model: MODEL,
+        max_tokens: 1024,
+        messages: [{ role: "system", content: SYSTEM_PROMPT }, ...sanitized],
+      }),
     });
 
-    if (response.stop_reason === "refusal") {
-      return res.status(200).json({
-        reply: "I'd rather not go there — ask me something about my career and I'm all yours.",
-      });
+    if (!orRes.ok) {
+      const detail = await orRes.text().catch(() => "");
+      console.error("OpenRouter error:", orRes.status, detail.slice(0, 500));
+      return res.status(502).json({ error: "twin_unavailable" });
     }
-    const reply = response.content
-      .filter((b) => b.type === "text")
-      .map((b) => b.text)
-      .join("");
+    const data = await orRes.json();
+    const reply = data.choices?.[0]?.message?.content?.trim();
+    if (!reply) {
+      console.error("OpenRouter returned no content:", JSON.stringify(data).slice(0, 500));
+      return res.status(502).json({ error: "twin_unavailable" });
+    }
     return res.status(200).json({ reply });
   } catch (err) {
     console.error("chat error:", err);

@@ -10,7 +10,7 @@ Claude-powered "digital twin" you can chat with by clicking the character.
   level (sky, buildings, decorations) with signposts and a flagpole finale
 - `data.js` — all career content (levels, narration, facts); edit this to change the story
 - `chat.js` + `api/chat.js` — chat panel posting to a Vercel serverless function that calls
-  Claude with Nick's full career context + which level the visitor is currently viewing
+  Claude (via OpenRouter) with Nick's full career context + which level the visitor is viewing
 
 ## Run locally (static, no chat)
 
@@ -29,13 +29,14 @@ npm i -g vercel
 vercel dev
 ```
 
-Set `ANTHROPIC_API_KEY` in `.env` or via `vercel env`.
+Set `OPENROUTER_API_KEY` in `.env` or via `vercel env`.
 
 ## Deploy
 
-Push to a git repo, import into [Vercel](https://vercel.com), and add the
-`ANTHROPIC_API_KEY` environment variable. Static files serve as-is; `api/chat.js`
-becomes a serverless function automatically.
+Import the repo into [Vercel](https://vercel.com) and add the `OPENROUTER_API_KEY`
+environment variable (get a key at openrouter.ai — set a spend cap there, since the
+endpoint is public). Static files serve as-is; `api/chat.js` becomes a serverless
+function automatically. The model is set in `api/chat.js` (`MODEL`).
 
 ## Customizing the sprite
 
