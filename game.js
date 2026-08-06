@@ -385,7 +385,7 @@
   const zoneById = (id) => zones.find((z) => z.lvl.id === id);
   const at = (id, f) => { const z = zoneById(id); return z.start + (z.end - z.start) * f; };
   const mediaStart = zoneById("nyc-media").start;   // tiki drink appears
-  const dropX = at("mediacom", 0.75);               // drink dropped, laptop appears
+  const dropX = at("mediacom", 0.88);               // drink dropped, laptop appears
   const jpmcStart = zoneById("jpmc").start;         // laptop → AI orb
   const anchors = [
     { x: at("scranton", 0.38), draw: drawPaperCo },
