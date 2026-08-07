@@ -774,30 +774,30 @@
       for (let dx = (b % 2) * 8; dx < W; dx += 16) ctx.fillRect(dx, by, 8, 5);
     }
 
-    // sun / moon with glow
-    const finale = zoneAt(probe).lvl.id === "finale";
-    const sunX = W - 140, sunY = 62;
-    ctx.fillStyle = finale ? "rgba(245,243,206,0.14)" : "rgba(255,245,157,0.18)";
-    ctx.fillRect(sunX - 16, sunY - 16, 80, 80);
-    ctx.fillStyle = finale ? "rgba(245,243,206,0.28)" : "rgba(255,245,157,0.32)";
-    ctx.fillRect(sunX - 8, sunY - 8, 64, 64);
-    ctx.fillStyle = finale ? "#f5f3ce" : "#fff59d";
-    ctx.fillRect(sunX, sunY, 48, 48);
-    ctx.fillStyle = finale ? "#fffdf0" : "#ffffc4";
-    ctx.fillRect(sunX + 5, sunY + 5, 20, 20);
-
-    // clouds (slow parallax)
-    for (let i = 0; i < 7; i++) {
-      const cx = ((i * 640 + 90 - camX * 0.15) % (W + 500) + W + 500) % (W + 500) - 250;
-      drawCloud(cx, 70 + (i % 3) * 54, 0.9 + (i % 2) * 0.5);
-    }
-
     // far layer, then atmospheric haze pushes it into the distance
     drawDecorations(camX, gy, 0.45, "far");
     ctx.fillStyle = skyBottom;          // sky-colored wash = aerial perspective
     ctx.globalAlpha = 0.45;
     ctx.fillRect(0, 0, W, gy);
     ctx.globalAlpha = 1;
+
+    // sun / moon with glow — drawn after the haze so it stays crisp
+    const finale = zoneAt(probe).lvl.id === "finale";
+    const sunX = W - 140, sunY = 62;
+    ctx.fillStyle = finale ? "rgba(245,243,206,0.16)" : "rgba(255,238,120,0.22)";
+    ctx.fillRect(sunX - 12, sunY - 12, 68, 68);
+    ctx.fillStyle = finale ? "rgba(245,243,206,0.34)" : "rgba(255,238,120,0.42)";
+    ctx.fillRect(sunX - 5, sunY - 5, 54, 54);
+    ctx.fillStyle = finale ? "#eceabf" : "#ffe95e";
+    ctx.fillRect(sunX, sunY, 44, 44);
+    ctx.fillStyle = finale ? "#f7f5dc" : "#fff8b0";
+    ctx.fillRect(sunX + 4, sunY + 4, 18, 18);
+
+    // clouds (slow parallax) — in front of the haze, so they read as near sky
+    for (let i = 0; i < 7; i++) {
+      const cx = ((i * 640 + 90 - camX * 0.15) % (W + 500) + W + 500) % (W + 500) - 250;
+      drawCloud(cx, 70 + (i % 3) * 54, 0.9 + (i % 2) * 0.5);
+    }
 
     drawFliers(t, zoneAt(probe).lvl.id, gy, camX);
     drawDecorations(camX, gy, 1.0, "near");
