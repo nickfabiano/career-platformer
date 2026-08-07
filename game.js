@@ -71,14 +71,14 @@
     "......HHhiiiihhhHHHHHH......",
     "......HHSSSSSSSSSSSSHH......",
     "......HSSSSSSSSSSSSSSH......",
-    "......HSSEESSSSSSEESSH......",
-    ".....GGGGGGGGGGGGGGGGGG.....",
-    ".....GLLLLGGSSSSGGLLLLG.....",
-    ".....GLElLGGSSSSGGLElLG.....",
-    ".....GLLLLGGSSSSGGLLLLG.....",
-    ".....GGGGGGSSSSSSGGGGGG.....",
+    "......HSSEESSSSSEESSSH......",
+    ".......GGGGGGGGGGGGGG.......",
+    ".......GLLLLLGGLLLLLG.......",
+    ".......GLEElLGGLEElLG.......",
+    ".......GLLLLLGGLLLLLG.......",
+    ".......GGGGGGGGGGGGGG.......",
     "......SSSSSSSSSSSSSSSS......",
-    "......SSSSSSSsSSSSSSSS......",
+    "......SSSSSSSssSSSSSSS......",
     "......SSSSSSMMMMSSSSSS......",
     "......sSSSSSSSSSSSSSSs......",
     ".......sSSSSSSSSSSSSs.......",
@@ -296,33 +296,77 @@
     ctx.fillStyle = "#455a64"; ctx.fillRect(x - 11, gy - 10, 22, 2);
     ctx.fillStyle = "rgba(255,255,255,0.3)"; ctx.fillRect(x - 17, gy - 26, 34, 2);
   }
-  // --- Media-era props ---
-  function drawBillboard(x, gy, r) {
+  // --- Media-era props: brands from the agency years ---
+  const BRAND_ADS = {
+    abinbev: { l1: "AB INBEV", l2: "— SINCE 1366 —", bg: "#8e1b1b", fg: "#ffe082", rule: "#ffd54f" },
+    hilton:  { l1: "HILTON",   l2: "STAY  ✦  REWARDED",  bg: "#0d2f6b", fg: "#ffffff", rule: "#90caf9" },
+    dell:    { l1: "DELL",     l2: "TECHNOLOGIES",            bg: "#0b5c9e", fg: "#ffffff", rule: "#4fc3f7" },
+    stella:  { l1: "STELLA",   l2: "ARTOIS",                  bg: "#7a1f1f", fg: "#f5d76e", rule: "#e0b84c" },
+    generic: { l1: "YOUR AD",  l2: "HERE",                    bg: "#f2f4f5", fg: "#c62828", rule: "#90a4ae" },
+  };
+  function drawBillboard(x, gy, key, t) {
+    const ad = BRAND_ADS[key] || BRAND_ADS.generic;
     ctx.fillStyle = "#4e342e";
     ctx.fillRect(x - 42, gy - 90, 10, 90); ctx.fillRect(x + 32, gy - 90, 10, 90);
     ctx.fillStyle = "#3e2723";
     ctx.fillRect(x - 42, gy - 90, 4, 90); ctx.fillRect(x + 32, gy - 90, 4, 90);
     ctx.fillStyle = "#6d4c41"; ctx.fillRect(x - 38, gy - 62, 74, 6);   // cross brace
-    ctx.fillStyle = "#37474f"; ctx.fillRect(x - 74, gy - 152, 148, 68);
-    ctx.fillStyle = "#eceff1"; ctx.fillRect(x - 70, gy - 148, 140, 60);
-    ctx.fillStyle = "rgba(0,0,0,0.12)"; ctx.fillRect(x - 70, gy - 96, 140, 8);
-    ctx.fillStyle = "#ffd54f";                                          // marquee lights
-    for (let i = 0; i < 7; i++) {
-      ctx.fillRect(x - 60 + i * 20, gy - 160, 7, 7);
-      ctx.fillStyle = "rgba(255,213,79,0.3)"; ctx.fillRect(x - 62 + i * 20, gy - 162, 11, 11);
-      ctx.fillStyle = "#ffd54f";
-    }
+    ctx.fillStyle = "#37474f"; ctx.fillRect(x - 74, gy - 152, 148, 68); // frame
+    ctx.fillStyle = "#546e7a"; ctx.fillRect(x - 74, gy - 152, 148, 4);
+    ctx.fillStyle = ad.bg; ctx.fillRect(x - 70, gy - 148, 140, 60);     // panel
+    ctx.fillStyle = "rgba(255,255,255,0.10)"; ctx.fillRect(x - 70, gy - 148, 140, 14);
+    ctx.fillStyle = "rgba(0,0,0,0.18)"; ctx.fillRect(x - 70, gy - 96, 140, 8);
+    ctx.fillStyle = ad.rule;                                            // accent rule
+    ctx.fillRect(x - 46, gy - 116, 92, 3);
     ctx.textAlign = "center";
-    if (r < 0.5) {
-      ctx.fillStyle = "#d32f2f"; ctx.font = "bold 20px monospace";
-      ctx.fillText("YOUR AD", x, gy - 122);
-      ctx.fillText("HERE", x, gy - 100);
-    } else {
-      ctx.fillStyle = "#1565c0"; ctx.font = "bold 22px monospace";
-      ctx.fillText("BUY!", x, gy - 122);
-      ctx.fillStyle = "#e65100"; ctx.fillRect(x - 32, gy - 114, 64, 18);
-      ctx.fillStyle = "#f9a825"; ctx.fillRect(x - 32, gy - 114, 64, 14);
-      ctx.fillStyle = "#fff59d"; ctx.fillRect(x - 30, gy - 112, 20, 5);
+    ctx.fillStyle = ad.fg;
+    ctx.font = "bold 20px monospace"; ctx.fillText(ad.l1, x, gy - 122);
+    ctx.font = "bold 11px monospace"; ctx.fillText(ad.l2, x, gy - 102);
+    // marquee lights, alternating so the board feels alive
+    for (let i = 0; i < 7; i++) {
+      const on = (Math.floor(t * 2) + i) % 2 === 0;
+      ctx.fillStyle = on ? "rgba(255,213,79,0.35)" : "rgba(255,213,79,0.12)";
+      ctx.fillRect(x - 62 + i * 20, gy - 162, 11, 11);
+      ctx.fillStyle = on ? "#ffe082" : "#9e8a4a";
+      ctx.fillRect(x - 60 + i * 20, gy - 160, 7, 7);
+    }
+  }
+  // Times Square: stacked screens, vertical ticker, neon spill
+  function drawTimesSquare(x, gy, t) {
+    const w = 176, h = 372;
+    ctx.fillStyle = "#14141c"; ctx.fillRect(x - w / 2, gy - h, w, h);
+    ctx.fillStyle = "rgba(255,255,255,0.06)"; ctx.fillRect(x - w / 2, gy - h, 6, h);
+    ctx.fillStyle = "rgba(0,0,0,0.4)"; ctx.fillRect(x + w / 2 - 10, gy - h, 10, h);
+    const panels = [
+      { bg: "#8e1b1b", fg: "#ffe082", txt: "AB INBEV" },
+      { bg: "#0d2f6b", fg: "#ffffff", txt: "HILTON" },
+      { bg: "#0b5c9e", fg: "#ffffff", txt: "DELL" },
+    ];
+    panels.forEach((p, i) => {
+      const py = gy - h + 26 + i * 84;
+      ctx.fillStyle = "#000"; ctx.fillRect(x - 74, py - 4, 148, 72);
+      ctx.fillStyle = p.bg; ctx.fillRect(x - 70, py, 140, 64);
+      ctx.fillStyle = "rgba(255,255,255,0.12)"; ctx.fillRect(x - 70, py, 140, 16);
+      ctx.fillStyle = p.fg; ctx.font = "bold 20px monospace"; ctx.textAlign = "center";
+      ctx.fillText(p.txt, x, py + 40);
+      ctx.fillStyle = "rgba(255,255,255,0.18)";                        // screen scanlines
+      for (let sy = py + 3; sy < py + 64; sy += 7) ctx.fillRect(x - 70, sy, 140, 1);
+      ctx.fillStyle = "rgba(255,220,120,0.10)";                        // light spill
+      ctx.fillRect(x - 84, py - 6, 168, 78);
+    });
+    // vertical scrolling ticker down the side
+    ctx.fillStyle = "#07070f"; ctx.fillRect(x - w / 2 + 6, gy - h + 20, 16, h - 40);
+    for (let k = 0; k < 14; k++) {
+      const ty = gy - h + 30 + ((k * 26 + t * 34) % (h - 60));
+      ctx.fillStyle = k % 3 === 0 ? "#00e676" : "#ffd600";
+      ctx.fillRect(x - w / 2 + 9, ty, 10, 5);
+    }
+    // marquee crown
+    ctx.fillStyle = "#37474f"; ctx.fillRect(x - w / 2 - 8, gy - h - 16, w + 16, 18);
+    for (let i = 0; i < 10; i++) {
+      const on = (Math.floor(t * 3) + i) % 2 === 0;
+      ctx.fillStyle = on ? "#fff59d" : "#6d6134";
+      ctx.fillRect(x - w / 2 + i * 18, gy - h - 12, 9, 9);
     }
   }
   // --- West Chelsea / Meatpacking brick low-rise (Twitter era) ---
@@ -537,8 +581,9 @@
             ctx.fillStyle = "#2e7d32"; ctx.fillRect(sx + 3, gy - 5, 4, 5);
           }
         } else if (deco === "smallcity") {
-          if (r > 0.85) drawBillboard(sx, gy, r * 2 - 1.4);
-          else if (r > 0.5) drawBuilding(sx, gy, 96 + r * 48, 128 + r * 96, "#5f5048", "#ffe082", i * 4.3);
+          // Billboards are placed as spaced anchors only — a random spawn here
+          // could land on top of one and overlap.
+          if (r > 0.5) drawBuilding(sx, gy, 96 + r * 48, 128 + r * 96, "#5f5048", "#ffe082", i * 4.3);
           else {
             ctx.fillStyle = "#37474f"; ctx.fillRect(sx, gy - 29, 35, 29);   // dumpster
             ctx.fillStyle = "#455a64"; ctx.fillRect(sx, gy - 29, 12, 29);
@@ -546,8 +591,7 @@
             ctx.fillStyle = "#1c262b"; ctx.fillRect(sx + 3, gy - 6, 6, 6); ctx.fillRect(sx + 26, gy - 6, 6, 6);
           }
         } else if (deco === "office") {
-          if (r > 0.88) drawBillboard(sx, gy, r * 4 % 1);
-          else if (r > 0.45) drawBuilding(sx, gy, 112 + r * 64, 176 + r * 128, "#6d4c41", "#ffe082", i * 2.7);
+          if (r > 0.45) drawBuilding(sx, gy, 112 + r * 64, 176 + r * 128, "#6d4c41", "#ffe082", i * 2.7);
         } else if (deco === "city") {
           if (r > 0.4) drawBrickBuilding(sx, gy, r);
         } else if (deco === "wallstreet") {
@@ -566,17 +610,29 @@
   const mediaStart = zoneById("nyc-media").start;   // tiki drink appears
   const dropX = at("mediacom", 0.88);               // drink dropped, laptop appears
   const jpmcStart = zoneById("jpmc").start;         // laptop → AI orb
+  // Set pieces at fixed world positions. Billboards live here (not in the random
+  // spawner) so spacing is guaranteed and they can never overlap each other.
   const anchors = [
     { x: at("scranton", 0.38), draw: drawPaperCo },
     { x: at("scranton", 0.62), draw: drawBeetStand },
     { x: at("scranton", 0.82), draw: drawJello },
-    { x: at("nyc-media", 0.30), draw: (sx, gy) => drawBillboard(sx, gy, 0.3) },
-    { x: at("nyc-media", 0.72), draw: (sx, gy) => drawBillboard(sx, gy, 0.8) },
-    { x: at("mediacom", 0.30), draw: (sx, gy) => drawBillboard(sx, gy, 0.4) },
+    { x: at("nyc-media", 0.20), draw: (sx, gy, t) => drawBillboard(sx, gy, "abinbev", t) },
+    { x: at("nyc-media", 0.55), draw: (sx, gy, t) => drawTimesSquare(sx, gy, t) },
+    { x: at("nyc-media", 0.88), draw: (sx, gy, t) => drawBillboard(sx, gy, "hilton", t) },
+    { x: at("mediacom", 0.18), draw: (sx, gy, t) => drawBillboard(sx, gy, "dell", t) },
+    { x: at("mediacom", 0.45), draw: (sx, gy, t) => drawBillboard(sx, gy, "stella", t) },
+    { x: at("mediacom", 0.70), draw: (sx, gy, t) => drawBillboard(sx, gy, "generic", t) },
     { x: at("jpmc", 0.18), draw: drawBankFacade },
     { x: at("jpmc", 0.50), draw: (sx, gy) => drawHoloPanel(sx, gy - 210) },
     { x: at("jpmc", 0.64), draw: drawRobot },
   ];
+  // Guard against future edits reintroducing an overlap: warn if any two set
+  // pieces land closer than a billboard is wide.
+  for (let i = 1; i < anchors.length; i++) {
+    if (anchors[i].x - anchors[i - 1].x < 200) {
+      console.warn("career-platformer: set pieces may overlap at world x", anchors[i].x);
+    }
+  }
 
   // Animated sky/flying elements per era
   function drawFliers(t, zoneId, gy, camX) {
@@ -590,10 +646,19 @@
       ctx.fillStyle = "#90a4ae"; ctx.fillRect(px + 12, py + 10, 17, 5);  // wing
       ctx.fillStyle = "#37474f"; ctx.fillRect(px + 4, py + 2, 7, 5);     // cockpit
       ctx.fillStyle = "#78909c"; ctx.fillRect(px - 64, py + 4, 64, 3);   // tow line
-      ctx.fillStyle = "#e0d9a0"; ctx.fillRect(px - 232, py - 10, 168, 32);
-      ctx.fillStyle = "#fff9c4"; ctx.fillRect(px - 232, py - 10, 168, 27);
-      ctx.fillStyle = "#c62828"; ctx.font = "bold 15px monospace"; ctx.textAlign = "center";
-      ctx.fillText("YOUR AD HERE", px - 148, py + 8);
+      // banner text rotates between clients on each pass
+      const BANNERS = [
+        { txt: "AB INBEV", bg: "#8e1b1b", fg: "#ffe082" },
+        { txt: "HILTON", bg: "#0d2f6b", fg: "#ffffff" },
+        { txt: "DELL", bg: "#0b5c9e", fg: "#ffffff" },
+        { txt: "YOUR AD HERE", bg: "#fff9c4", fg: "#c62828" },
+      ];
+      const ban = BANNERS[Math.floor(t / 14) % BANNERS.length];
+      ctx.fillStyle = "rgba(0,0,0,0.25)"; ctx.fillRect(px - 234, py - 8, 168, 32);
+      ctx.fillStyle = ban.bg; ctx.fillRect(px - 232, py - 10, 168, 30);
+      ctx.fillStyle = "rgba(255,255,255,0.18)"; ctx.fillRect(px - 232, py - 10, 168, 7);
+      ctx.fillStyle = ban.fg; ctx.font = "bold 15px monospace"; ctx.textAlign = "center";
+      ctx.fillText(ban.txt, px - 148, py + 9);
     }
     if (zoneId === "twitter") {
       // the flock
@@ -803,7 +868,7 @@
     drawDecorations(camX, gy, 1.0, "near");
     for (const a of anchors) {
       const ax = a.x - camX;
-      if (ax > -200 && ax < W + 200) a.draw(ax, gy);
+      if (ax > -240 && ax < W + 240) a.draw(ax, gy, t);
     }
 
     // signposts at level starts + flagpole at finale
