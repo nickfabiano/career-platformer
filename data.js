@@ -18,7 +18,7 @@ const CAREER = {
       },
       narration: [
         "Every run starts at a tutorial level. Mine was Scranton, PA — strategic communication and business administration, cum laude.",
-        "Side quests completed: web editor and PR consultant for the university's research office, marketing internships at Hyrell and IDGB, a summer selling lumber for Black Locust — and president of the PRSSA chapter, the first to take it to the Bateman Case Study Competition.",
+        "Side quests: president of the PRSSA chapter, leading 25+ members and four VPs, and the first to take it to the Bateman Case Study Competition — plus four internships along the way.",
       ],
       facts: ["Cum Laude", "PRSSA President", "Bateman Competition", "4 internships"],
     },
@@ -35,8 +35,8 @@ const CAREER = {
         deco: "smallcity",
       },
       narration: [
-        "New city, new map. I started as a Media Analyst at Union Square Media Group — running and optimizing campaigns, A/B testing, digging for the data insights buyers actually used.",
-        "Then a jump to Vizeum as Portfolio Analyst on Anheuser-Busch InBev, helping manage a $500 million annual media budget, building investment tools used by every activation team, and taking on director-level data modeling projects.",
+        "New city, new map. I started as a Media Analyst at Union Square Media Group — running campaigns, A/B testing, and digging for the insights buyers actually used.",
+        "Then a jump to Vizeum as Portfolio Analyst on Anheuser-Busch InBev: helping steer a $500 million annual media budget and building investment tools every activation team used.",
       ],
       facts: ["$500M media budget", "A/B testing", "Investment tools adopted agency-wide"],
     },
@@ -53,9 +53,8 @@ const CAREER = {
         deco: "office",
       },
       narration: [
-        "A bigger dungeon: a global media agency. In Global Strategy, Planning & Operations I was account lead for client spend reporting and forecasting, supervising regional leads and partnering with the strategy director on initiatives for the client's CMO.",
-        "Then I leveled up into Global Project Manager, Technology & Automation: a large-scale Salesforce data architecture and data warehousing initiative for a major global client, managing development of an industry-leading AI/ML product, and shipping internal and external products built with Python and SQL.",
-        "Boss defeated: a global portfolio rationalization — structured build-vs-maintain-vs-retire decisions across the agency's proprietary tools. Picked up my Certified Scrum Master along the way.",
+        "A bigger dungeon: a global media agency. In Global Strategy & Operations I was account lead for spend reporting and forecasting, supervising regional leads and working with the strategy director on the client CMO's initiatives.",
+        "Then I leveled up to Global PM, Technology & Automation — a large-scale Salesforce data architecture initiative, an industry-leading AI/ML product, and internal and external products shipped in Python and SQL. Boss defeated: a global portfolio rationalization.",
       ],
       facts: ["Salesforce data architecture", "AI/ML product", "Python + SQL", "CSM 2020"],
     },
@@ -73,8 +72,7 @@ const CAREER = {
       },
       narration: [
         "The blue-bird city level. I owned operational support for a huge, distributed advertiser population on the ads platform, working directly with Sales and Product Marketing.",
-        "High score: a 1,000%+ improvement in meaningful link clicks through data-informed UI changes. Cut development time 40% by designing and rolling out new agile processes across distributed teams.",
-        "I replaced manual publisher strike-removal with an auditable, API-driven workflow, launched content personalization from original cohort analysis, and piloted the platform's first accessibility initiative.",
+        "High score: 1,000%+ more meaningful link clicks from data-informed UI changes, 40% less development time from new agile processes, an API-driven replacement for manual publisher strike-removal, and the platform's first accessibility initiative.",
       ],
       facts: ["+1,000% link clicks", "-40% dev time", "First a11y initiative", "API-driven workflows"],
     },
@@ -91,9 +89,8 @@ const CAREER = {
         deco: "wallstreet",
       },
       narration: [
-        "The castle level. I shape AI strategy for digital assistants reaching nearly 100 million customers (4M monthly active users), keeping a large cross-functional org aligned.",
-        "I automated executive reporting with agentic workflows and MCP integrations, defined operating models for agentic development teams from a blank page, and drove 30% efficiency gains across the digital product organization.",
-        "I'm the primary point of contact for external partners including Apple and Google, a trusted advisor to lines of business on AI adoption, and I built onboarding that accelerated new-hire first contributions by 75%. Achievement unlocked: Chase Spotlight Award for Excellence through Curiosity.",
+        "The castle level. I shape AI strategy for digital assistants reaching nearly 100 million customers, and I'm the primary point of contact for external partners including Apple and Google.",
+        "I automated executive reporting with agentic workflows and MCP integrations, defined operating models for agentic development teams from a blank page, and drove 30% efficiency gains across the digital product organization. Achievement unlocked: the Chase Spotlight Award.",
       ],
       facts: ["~100M customers", "Agentic + MCP workflows", "30% efficiency gains", "Apple & Google partner"],
     },

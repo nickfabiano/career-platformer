@@ -15,12 +15,15 @@
     window.__chatOpened = true;
     panel.classList.add("open");
     panel.setAttribute("aria-hidden", "false");
+    // Fade the narration out so the chat is the only text on screen
+    document.body.classList.add("chat-open");
     updateContext();
     input.focus();
   }
   function closeChat() {
     panel.classList.remove("open");
     panel.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("chat-open");
   }
   function updateContext() {
     const lvl = window.currentLevel;
