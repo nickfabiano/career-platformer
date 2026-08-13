@@ -152,6 +152,52 @@ legal exposure is for Nick's own agreements/counsel, not for me.
 
 ## Mediacom — Global Strategy & Ops → Global PM, Technology & Automation (2018 – 2021)
 
+**⚠️ ACCURACY CORRECTION — Python/SQL** `[PUBLIC]`
+Nick's resume line *"rolled out multiple products utilizing Python and SQL"* means
+**the products** used those languages — **he did not write them**. He is a
+product/program leader who is technical enough to work directly with engineers on
+requirements and architecture, not a hands-on developer. Fixed in `data.js` and
+`api/chat.js` (2026-08-06), and an explicit no-overclaiming rule was added to the
+twin's system prompt. *(Recommend rewording the resume line too — as written it
+invites a false assumption in technical screens.)*
+
+**The AI/ML product — what it actually was** `[PUBLIC]`
+A **computer-vision** product (built on CV APIs) that predicted **performance and
+attention metrics** for an advertiser's prospective banner and video ads. It let
+advertisers optimize before spending: logo placement, color scheming, timing of
+text displays, and how quickly to cut in video. Nick managed development with data
+science and full-stack engineering.
+*(Far more compelling than "industry-leading AI/ML product" — now in the narration.)*
+
+**⭐ Best failure story in the interview — the mis-scope** `[PUBLIC]`
+The Salesforce data architecture project was his **first project as a technical
+project manager**, and he **mis-scoped it** — committed to faster timelines than the
+team could deliver. What he did: was immediately transparent and forthcoming with
+the client rather than hiding the slip, then worked with them to **prioritize the
+dashboards they most wanted and shipped those first**. The client took it well
+*because* of the honesty and the willingness to re-prioritize around their
+definition of important. Lesson he still applies: thorough scoping and real
+discovery up front, every time.
+*(Ideal interview-answer shape: real failure, owned fast, specific recovery,
+durable lesson. Should be a headline answer for "tell me about a failure.")*
+
+**Strategy → Technology: engineered it (again)** `[PUBLIC]`
+While still in the Global Strategy role he took on **one technical implementation
+project**, and instantly fell in love with working on requirements and with
+technical teams. That led to a **diagonal promotion** onto another team. He calls it
+career-defining. *(Third confirmed instance of the self-directed-move pattern.)*
+
+**Agency life / new business pitches** `[PUBLIC]`
+- Media has high turnover — a revolving door of interesting characters; he still
+  keeps in touch with many friends from agency life
+- Vendor meetings came with perks: "enough free lunch and merchandise to last a
+  lifetime"
+- **Favorite memories: new business pitches.** Where the late nights were spent and
+  where the agency's most creative people did brainstorming and ideation
+- Those pitches gave him his **first real exposure to C-suite executives** — he
+  worked alongside them directly
+- The camaraderie of late nights in advertising is something he'll never forget
+
 ---
 
 ## Vizeum — Portfolio Analyst, Anheuser-Busch InBev (2018)

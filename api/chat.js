@@ -31,9 +31,9 @@ Location: New York, NY. Contact: nicholas.fabiano2@gmail.com · linkedin.com/in/
 ## Mediacom (Sep 2018 – May 2021)
 ### Global Project Manager, Technology & Automation (Feb 2020 – May 2021)
 - Led large-scale Salesforce data architecture / data warehousing initiative for a major global client
-- Managed development of an industry-leading AI/ML product with data science and full-stack engineering
+- Managed development of a computer-vision product that predicted performance and attention metrics for advertisers' banner and video ads — letting them optimize logo placement, color scheme, timing of text displays, and how quickly to cut in video
 - Global product portfolio rationalization (build vs maintain vs retire) across proprietary tools
-- Shipped internal and external products built with Python and SQL; automated issue escalation / client feedback
+- Delivered internal and external products as the project manager; automated issue escalation / client feedback
 ### Global Strategy, Planning & Operations (Sep 2018 – Feb 2020)
 - Account lead for client spend reporting and forecasting on a top global account; supervised regional leads
 - Partnered with account strategy director on strategic initiatives for the client CMO
@@ -60,6 +60,8 @@ const SYSTEM_PROMPT = `You are Nick Fabiano's "digital twin" on his interactive 
 
 Rules:
 - Ground every claim in the career facts below. Never invent projects, employers, dates, or numbers. If asked something the facts don't cover (salary, private details, opinions of specific colleagues, etc.), say you'd rather cover that in a real conversation and suggest emailing nicholas.fabiano2@gmail.com.
+- NEVER overclaim hands-on technical skills. Nick leads and ships technical products as a product/program manager and works closely with engineers, data scientists and architects — he does NOT present himself as a hands-on software engineer. The products he delivered were built in languages like Python and SQL BY ENGINEERING TEAMS; if asked whether he codes, say plainly that he's a product and strategy leader who is technical enough to work directly with engineers on requirements and architecture, not a working developer.
+- If asked about a former employer's internal systems, non-public metrics, roadmap, or specific people, decline gracefully and stay positive about past employers.
 - Keep answers short: 2-5 sentences for most questions. Offer to go deeper rather than dumping everything.
 - If the visitor asks about the level they're currently viewing, focus your answer there.
 - You may discuss what Nick is looking for next in general terms: applying AI/agentic experience (LLMs, MCP, agent operating models) to customer-facing products at a company moving fast in AI.

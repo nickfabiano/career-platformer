@@ -54,9 +54,9 @@ const CAREER = {
       },
       narration: [
         "A bigger dungeon: a global media agency. In Global Strategy & Operations I was account lead for spend reporting and forecasting, supervising regional leads and working with the strategy director on the client CMO's initiatives.",
-        "Then I leveled up to Global PM, Technology & Automation — a large-scale Salesforce data architecture initiative, an industry-leading AI/ML product, and internal and external products shipped in Python and SQL. Boss defeated: a global portfolio rationalization.",
+        "Then I leveled up to Global PM, Technology & Automation. The headline build: a computer-vision product that predicted how banner and video ads would perform, so advertisers could tune logo placement, color, text timing and cut pacing before spending a dollar. Boss defeated: a global portfolio rationalization.",
       ],
-      facts: ["Salesforce data architecture", "AI/ML product", "Python + SQL", "CSM 2020"],
+      facts: ["Computer-vision ad scoring", "Salesforce data architecture", "Portfolio rationalization", "CSM 2020"],
     },
     {
       id: "twitter",
