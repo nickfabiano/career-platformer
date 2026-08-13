@@ -131,6 +131,14 @@ His team was demonstrated profitable via an analysis of ad dollars spent, so the
 whole team stayed intact through the layoff period. He left later, of his own
 volition, once he'd secured a role he was excited about at JPMC.
 
+**The office itself** `[PUBLIC]`
+The food was extraordinary and there was **cold brew on tap** — perks he says he'll
+remember forever. He specifically calls out the **kitchen staff** as incredible.
+The whole building felt like home and he loved being there.
+*(Warmth material. The kitchen-staff mention is the good part — he remembers the
+people behind the perks, not just the perks. Nice, human note for the twin when
+someone asks what he misses or what a place felt like.)*
+
 **Acquisition-era stories** `[HOLD]` — *deliberately not recorded*
 Nick has funny stories from the acquisition period. Decision (2026-08-06): they do
 not ship, and were intentionally never written down. Reason is reputational rather
