@@ -92,7 +92,53 @@ on the resume — worth putting in the JPMC narration.)*
 ---
 
 ## Twitter (now X) — Platform Manager, Scaled Solutions (2021 – 2023)
-*(Flagged by Nick as the source of most of the funny/dinner-party stories.)*
+
+**How he got in** `[PUBLIC]`
+Started as a **contractor** on the scaled education team, providing structure and
+platform management behind **Twitter Flight School** — educating advertisers on how
+to use Twitter's ad products. Converted to full-time quickly, which he describes as
+a dream come true.
+
+**⭐ The bookmark button** `[PUBLIC]` — *biggest underused item in the whole interview*
+He pitched product ideas for Tweets themselves, and one **scaled to all users**:
+bringing the **bookmark button to the forefront of the interface** instead of
+burying it behind the ellipsis menu. Also contributed to Ads Manager functionality.
+*(Not on the resume or LinkedIn. A shipped consumer product change at that scale is
+the most concrete credential he has — belongs in the Twitter narration AND on the
+resume.)*
+
+**The 1,000% link clicks — the actual story** `[PUBLIC]`
+He noticed a new product wasn't getting the attention it deserved. Ran **heat-map
+analysis**, used it to justify moving the link to a high-traffic location in the
+interface, and clicks climbed accordingly. Pattern: observation → data to back it →
+placement change → outcome.
+
+**Favorite manager of his career** `[PUBLIC]`
+His manager at Twitter is the best he's had. Two sayings that stuck permanently:
+- *"Help is not coming."*
+- *"I empower you, I empower you, I empower you."*
+*(Excellent character material — quote these in the twin. They also explain the
+self-assigned-work pattern that shows up at JPMC.)*
+
+**The culture** `[PUBLIC]`
+Energy was infectious; creativity and empowerment under one roof; more free-flowing
+than he expected, and the fast pace was exactly what he wanted — he says he still
+craves that pace today. Colleagues used the platform religiously and were genuinely
+funny on it — real dogfooding, which he found refreshing.
+
+**Why he left** `[PUBLIC]` — *clean answer, ship as-is*
+His team was demonstrated profitable via an analysis of ad dollars spent, so the
+whole team stayed intact through the layoff period. He left later, of his own
+volition, once he'd secured a role he was excited about at JPMC.
+
+**Acquisition-era stories** `[HOLD]` — *deliberately not recorded*
+Nick has funny stories from the acquisition period. Decision (2026-08-06): they do
+not ship, and were intentionally never written down. Reason is reputational rather
+than legal — a public page aimed at recruiters is the wrong venue for stories about
+a former employer, regardless of whether they're permissible. Any question about
+legal exposure is for Nick's own agreements/counsel, not for me.
+**Twin behavior:** if a visitor asks about the acquisition or the layoffs, give the
+"why he left" answer above and don't editorialize about the company or anyone at it.
 
 ---
 
