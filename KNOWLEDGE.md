@@ -202,13 +202,59 @@ career-defining. *(Third confirmed instance of the self-directed-move pattern.)*
 
 ## Vizeum — Portfolio Analyst, Anheuser-Busch InBev (2018)
 
+**What the $500M actually meant** `[PUBLIC]` — *reframe; don't call it "managing money"*
+Nick pushed back on the money framing: it was less about managing the budget and
+more about **allocating the correct amount per brand and tracking every dollar
+spent** — and the tracking was arguably the more important half. His contribution:
+helping **launch and onboard all of the media buying teams onto the global media
+platform**, where every single media buy was logged with its brand, goals, and
+expected outcomes.
+*(This is his earliest platform-adoption story — the same "build the system AND
+drive adoption" move he repeats at JPMC. Connects the whole career arc.)*
+
 ---
 
 ## Union Square Media Group — Media Analyst (2017 – 2018)
 
+**First real job** `[SOFTEN — confirm naming]`
+A scrappy media-buying startup founded by serial entrepreneur **Joshua Keller**.
+Keller was extremely involved day to day, which Nick counts as a benefit: constant
+interaction with the founder/owner, and a close-up view of the real pain points an
+owner feels. *(Positive mention of a real, public person — confirm with Nick before
+shipping the name; the story works fine as "the founder" if he'd rather not.)*
+
+**The lesson** `[PUBLIC]`
+He came away understanding **what motivates people who have real stakes in a
+company's success** — owner mentality, learned by proximity rather than theory.
+
 ---
 
 ## University of Scranton + early career (–2018)
+
+**PRSSA presidency — he raised the bar and took the heat** `[PUBLIC]`
+His predecessors treated PRSSA as a résumé stamp. Nick wanted members to actually
+*work and earn* the college credit they were getting — **"much to the dismay of some
+of the members."** Entering the **Bateman Case Study Competition** was a no-brainer
+under that standard, and a core group was genuinely motivated, spending late nights
+ideating and assembling the competition materials. His payoff line: **those are the
+same people he sees succeeding in their careers now.**
+*(Real leadership story with an edge — he was willing to be unpopular to raise a
+standard, and it's vindicated years later. Much better than "chapter president.")*
+
+**Why strategic communication, and when it bent** `[PUBLIC]`
+He originally wanted the **spokesperson / crisis-management** side of communications.
+He pivoted once he found his passion for technology and
+implementation/onboarding/operations. He's still genuinely in awe watching an expert
+crisis-comms team work — but is very happy with the path he chose.
+
+**⭐ Biggest personal growth** `[PUBLIC]`
+Early in his career he **sharply separated his "work self" from his "home self"** —
+which he now considers a real error. It meant coworkers never really got to know him.
+With more experience and more comfort in his career, he now **brings his whole self
+to work.**
+*(The most human thing in the entire interview. Ideal answer for "how have you
+grown?" and a great note for the twin's personality — it also explains the developer
+rapport at JPMC.)*
 
 ---
 
