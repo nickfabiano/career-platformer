@@ -60,12 +60,34 @@ good for a laugh with any dev team he works with. He can't fully explain why.
 *(Strong, authentic differentiator: a strategy person that engineers actually
 like. Good candidate for the JPMC level narration.)*
 
+**What was broken before** `[PUBLIC]`
+The classic failure mode: all the important information lived in the heads of the
+busiest people. Updates constantly lagged, and the head of product was repeatedly
+left asking what the status of things was. After that happened a few times, Nick
+took it on himself — designed the solution *and* drove adoption. Nobody assigned
+it to him. *(Attribute the frustration to "a senior leader" rather than a
+specific role, to keep an identifiable person out of it.)*
+
+**The messy middle** `[PUBLIC]`
+Early rounds needed prompting refinements and guardrail updates — including
+scoping *where* the agent was allowed to post updates. The standout bug: the agent
+kept **drifting off the required update template**, reformatting the output on its
+own. He caught it in the first round of testing and corrected it.
+*(High-credibility detail — format drift is a failure mode every practitioner
+recognizes. Strong candidate for the twin; shows he actually built and tested this,
+not just sponsored it.)*
+
+**Partnerships → AI strategy: he engineered it** `[PUBLIC]`
+Not assigned, not luck. He got genuinely interested in AI solutions and went
+looking for a team working at the bleeding edge of it, then made the case for
+himself. He was given the role on the strength of demonstrated passion for the
+topic. *(This is the throughline of his recent career and is completely invisible
+on the resume — worth putting in the JPMC narration.)*
+
 **Notes / still needed**
 - No dinner-party stories from JPMC — the funny material lives in the Twitter era
-- ⬜ What went sideways in the efficiency work (the messy middle)
-- ⬜ Hardest moment / failure here
-- ⬜ Specific favorite coworkers or mentors
-- ⬜ The move from product partnerships → AI strategy: how and why
+- No specific named mentors offered; the developer/architect affinity above is the
+  human-warmth material for this role
 
 ---
 
