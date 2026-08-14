@@ -807,7 +807,7 @@
   // character stands further down the screen, clearing the card above it.
   function groundY() {
     const portrait = window.innerWidth / window.innerHeight < 0.85;
-    return Math.round(H * (portrait ? 0.90 : 0.84));
+    return Math.round(H * (portrait ? 0.92 : 0.84));
   }
 
   // ---- Character position (screen space) ----
@@ -981,16 +981,23 @@
 
   // ---- Current level tracking (HUD + chat context) ----
   const hudWorld = document.getElementById("hud-world");
+  const esc = (s) => s.replace(/[&<>"]/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  // Split so narrow screens can drop the title and keep just "WORLD 1-3" —
+  // the title is already the card heading directly below.
+  const hudLabel = (lvl) =>
+    `<span class="w-num">${esc(lvl.world)}</span>` +
+    `<span class="w-title"> · ${esc(lvl.title.toUpperCase())}</span>`;
   window.currentLevel = CAREER.levels[0];
   setInterval(() => {
     const z = zoneAt(camX + W * 0.32);
     if (z.lvl !== window.currentLevel) {
       window.currentLevel = z.lvl;
-      hudWorld.textContent = `${z.lvl.world} · ${z.lvl.title.toUpperCase()}`;
+      hudWorld.innerHTML = hudLabel(z.lvl);
       window.dispatchEvent(new CustomEvent("level-change", { detail: z.lvl }));
     }
   }, 200);
-  hudWorld.textContent = `${CAREER.levels[0].world} · ${CAREER.levels[0].title.toUpperCase()}`;
+  hudWorld.innerHTML = hudLabel(CAREER.levels[0]);
 
   // Sections now exist (and fonts may reflow the page) — build the scroll→world map
   computeMap();

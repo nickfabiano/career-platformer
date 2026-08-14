@@ -255,8 +255,8 @@ body.chat-open #story .card { pointer-events: none; }
     width: min(600px, 94vw);
     margin: 0 auto;
     padding: 11px 13px;
-    top: 3vh;
-    max-height: 62vh;   /* character starts at 66vh — leaves a ~1vh gap */
+    top: 9.5vh;         /* clears the stacked HUD above it */
+    max-height: 57vh;   /* character starts at ~68vh — leaves a ~1.5vh gap */
     overflow: hidden;
   }
   .card h2 { font-size: min(14px, 1.8vh); line-height: 1.28; margin-bottom: 4px; }
@@ -269,10 +269,10 @@ body.chat-open #story .card { pointer-events: none; }
 }
 
 @media (max-width: 600px) {
-  .hud { padding: 8px 10px; align-items: flex-start; }
+  .hud { padding: 7px 9px; align-items: flex-start; }
   .hud-name { font-size: 9px; }
-  /* Keep the world label on one line — it wrapped to three and collided
-     with the buttons on a phone. */
+  /* Stack the buttons so the level label gets the full width of the row,
+     and drop the level title (the card heading below already shows it). */
   .hud-left { min-width: 0; flex: 1; }
   .hud-world {
     font-size: 7px;
@@ -280,9 +280,11 @@ body.chat-open #story .card { pointer-events: none; }
     overflow: hidden;
     text-overflow: ellipsis;
     max-width: 100%;
+    margin-top: 5px;
   }
-  .hud-right { flex: 0 0 auto; gap: 5px; }
-  .hud-btn { font-size: 7px; padding: 6px 6px; white-space: nowrap; }
+  .hud-world .w-title { display: none; }
+  .hud-right { flex: 0 0 auto; flex-direction: column; align-items: flex-end; gap: 4px; }
+  .hud-btn { font-size: 7px; padding: 5px 6px; white-space: nowrap; }
   .card { padding: 10px 11px; }
 }
 
