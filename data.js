@@ -18,7 +18,7 @@ const CAREER = {
       },
       narration: [
         "Every run starts at a tutorial level. Mine was Scranton, PA — strategic communication and business administration, cum laude.",
-        "Side quests: president of the PRSSA chapter, leading 25+ members and four VPs, and the first to take it to the Bateman Case Study Competition — plus four internships along the way.",
+        "Side quest: PRSSA chapter president. My predecessors treated it as a résumé line; I wanted members to actually earn the credit — not a universally popular call at the time. We became the first chapter to enter the Bateman Case Study Competition, and the people who stayed late building that pitch are the ones I see succeeding now.",
       ],
       facts: ["Cum Laude", "PRSSA President", "Bateman Competition", "4 internships"],
     },
@@ -36,9 +36,9 @@ const CAREER = {
       },
       narration: [
         "New city, new map. I started as a Media Analyst at Union Square Media Group — running campaigns, A/B testing, and digging for the insights buyers actually used.",
-        "Then a jump to Vizeum as Portfolio Analyst on Anheuser-Busch InBev: helping steer a $500 million annual media budget and building investment tools every activation team used.",
+        "Then Vizeum, as Portfolio Analyst on Anheuser-Busch InBev. Less about managing a $500 million budget than tracking it: I helped launch the global media platform and onboard every buying team onto it, so each buy was logged with its brand, its goals and its expected outcome.",
       ],
-      facts: ["$500M media budget", "A/B testing", "Investment tools adopted agency-wide"],
+      facts: ["$500M media budget", "Global platform rollout", "Investment tools adopted agency-wide"],
     },
     {
       id: "mediacom",
@@ -71,10 +71,10 @@ const CAREER = {
         deco: "city",
       },
       narration: [
-        "The blue-bird city level. I owned operational support for a huge, distributed advertiser population on the ads platform, working directly with Sales and Product Marketing.",
-        "High score: 1,000%+ more meaningful link clicks from data-informed UI changes, 40% less development time from new agile processes, an API-driven replacement for manual publisher strike-removal, and the platform's first accessibility initiative.",
+        "The blue-bird city level. I came in as a contractor behind Twitter Flight School, teaching advertisers how to use the ad products, and was converted to full-time. Best manager of my career — \"help is not coming\" and \"I empower you, I empower you, I empower you\" have stuck with me ever since.",
+        "I pitched product ideas for Tweets themselves, and one shipped to every user: moving the bookmark button out of the ellipsis menu and into the interface. Heat-map analysis drove a 1,000%+ lift in meaningful link clicks, and new agile processes cut development time 40%.",
       ],
-      facts: ["+1,000% link clicks", "-40% dev time", "First a11y initiative", "API-driven workflows"],
+      facts: ["Bookmark button, shipped to all users", "+1,000% link clicks", "-40% dev time", "First a11y initiative"],
     },
     {
       id: "jpmc",
@@ -107,7 +107,8 @@ const CAREER = {
         deco: "flag",
       },
       narration: [
-        "You reached the flagpole — but the run isn't over. Click on me (the character!) any time to talk to my digital twin: ask about any role, a specific project, or where I'm headed next.",
+        "Since my first technical implementation project, every move I've made has been a deliberate step closer to technology and to where the real work gets done. Next: helping guide product vision at a tech-focused company, close to both the customers and the engineers.",
+        "The run isn't over — click on me any time to ask my digital twin about any role here, a specific project, or anything a résumé doesn't cover.",
       ],
       facts: [],
     },

@@ -259,17 +259,46 @@ rapport at JPMC.)*
 ---
 
 ## Cross-cutting
-- **Career through-line** (media → platforms → AI strategy):
-- **How I work** (management style, what teammates would say, pet peeves):
-- **What I'm looking for next** (specifics the twin may share):
-  - ⚠️ Currently the twin's prompt says "customer-facing products at a company
-    moving fast in AI" — too narrow for a site going to all employers. Needs Nick's
-    answer, then rewrite `api/chat.js`.
-- **Off the clock** (hobbies, family, hometown — whatever Nick wants public):
-- **Questions hiring managers actually ask** (and Nick's real answers):
+
+**Career through-line — in his words** `[PUBLIC]`
+> "Since my first tech implementation project, I've made conscious moves to get
+> closer and closer to technology and where the real work gets done, and I intend
+> to continue that journey."
+
+Supporting evidence (he engineered every move himself):
+Vizeum global media platform onboarding → one technical implementation project at
+Mediacom → diagonal promotion into Technology & Automation → Twitter contractor to
+full-time → JPMC product partnerships into AI strategy.
+
+**What he's looking for next** `[PUBLIC]` — *replaces the old too-narrow line*
+- Continue the journey into tech, ideally at a **more tech-focused company**
+- Help **guide product vision** while staying **close to both customers and engineers**
+- Positions himself as a **fast-learning generalist who works at a fast pace**
+- Says yes to: **interesting products** and **customer obsession at the core** of the company
+
+**How he works** `[PUBLIC]`
+- **Leads with trust**, both up and down. Lets people do the work however they see
+  fit, so long as it meets the quality and timing guidelines everyone agreed to
+- **As a report:** ideator, executor, and a partner you can trust to deliver with
+  quality and care at pace. Looks for ways to improve existing processes. Always
+  keeps his manager in the loop — "communication is key"
+- **As a colleague:** helps teammates wherever needed, happy to teach and coach,
+  and even more eager to learn from them
+
+**Off the clock** `[PUBLIC]`
+Working out, side projects (has a GitHub), cooking and trying new restaurants,
+board games, and an aspiring golfer.
 
 ## Twin behavior notes
-- Topics the twin should decline or redirect:
-  - Anything requiring non-public detail about a current or former employer's
-    internal systems, metrics, roadmap, or people
-- Tone calibration (how playful is too playful):
+
+**Tone — updated 2026-08-06** `[PUBLIC]`
+⚠️ **No video-game humor.** Nick's direction: answers should be what a hiring
+manager or recruiter would find valuable. Warm, direct, professional, substantive.
+The *site* keeps its game conceit; the *twin* does not do bits. (Previously the
+prompt invited "light video-game flavor" — removed.)
+
+**Topics to decline or redirect**
+- Non-public detail about any employer's internal systems, metrics, roadmap, or people
+- The Twitter acquisition period beyond the neutral "why he left" answer
+- Never overclaim hands-on engineering: he's a technical product/program leader, not
+  a working developer
