@@ -269,8 +269,20 @@ body.chat-open #story .card { pointer-events: none; }
 }
 
 @media (max-width: 600px) {
+  .hud { padding: 8px 10px; align-items: flex-start; }
   .hud-name { font-size: 9px; }
-  .hud-btn { font-size: 7px; padding: 6px 7px; }
+  /* Keep the world label on one line — it wrapped to three and collided
+     with the buttons on a phone. */
+  .hud-left { min-width: 0; flex: 1; }
+  .hud-world {
+    font-size: 7px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+  .hud-right { flex: 0 0 auto; gap: 5px; }
+  .hud-btn { font-size: 7px; padding: 6px 6px; white-space: nowrap; }
   .card { padding: 10px 11px; }
 }
 
