@@ -966,7 +966,7 @@
         <div class="world-tag">${lvl.world}</div>
         <h2>${lvl.title}</h2>
         <div class="role">${lvl.role}</div>
-        <div class="years">${lvl.years}</div>
+        ${lvl.years ? `<div class="years">${lvl.years}</div>` : ""}
         ${lvl.narration.map((p) => `<p>${p}</p>`).join("")}
         ${facts ? `<div class="facts">${facts}</div>` : ""}
       </div>`;

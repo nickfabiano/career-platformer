@@ -1,5 +1,6 @@
 // Career data — drives both the game world and the narration cards.
 // Each level owns a slice of the world; `span` fractions must sum to 1.
+// Copy is Nick's own; keep PARA1+PARA2 under ~560 chars so mobile cards don't clip.
 const CAREER = {
   name: "Nick Fabiano",
   tagline: "AI strategy & product leader — scroll to play",
@@ -9,7 +10,7 @@ const CAREER = {
       world: "WORLD 1-1",
       title: "The University of Scranton",
       role: "BA, Strategic Communication & Business Administration",
-      years: "2014 – 2018",
+      years: "2013 – 2017",
       span: 0.13,
       theme: {
         skyTop: "#7ec8f2", skyBottom: "#cdeffd",
@@ -17,10 +18,10 @@ const CAREER = {
         deco: "trees",
       },
       narration: [
-        "Every run starts at a tutorial level. Mine was Scranton, PA — strategic communication and business administration, cum laude.",
-        "Side quest: PRSSA chapter president. My predecessors treated it as a résumé line; I wanted members to actually earn the credit — not a universally popular call at the time. We became the first chapter to enter the Bateman Case Study Competition, and the people who stayed late building that pitch are the ones I see succeeding now.",
+        "I attended the University of Scranton — yes, that Scranton. I graduated with a degree in strategic communication with a minor in business administration, graduating cum laude. But don't be fooled by my non-technical degree! I've since gotten much more practical experience in software development and implementation.",
+        "I LOVE to stay busy. While obtaining my degree, I completed four internships and served as the PRSSA (Public Relations Student Society of America) chapter president.",
       ],
-      facts: ["Cum Laude", "PRSSA President", "Bateman Competition", "4 internships"],
+      facts: ["Cum Laude", "PRSSA President", "4 internships"],
     },
     {
       id: "nyc-media",
@@ -35,15 +36,15 @@ const CAREER = {
         deco: "smallcity",
       },
       narration: [
-        "New city, new map. I started as a Media Analyst at Union Square Media Group — running campaigns, A/B testing, and digging for the insights buyers actually used.",
-        "Then Vizeum, as Portfolio Analyst on Anheuser-Busch InBev. Less about managing a $500 million budget than tracking it: I helped launch the global media platform and onboard every buying team onto it, so each buy was logged with its brand, its goals and its expected outcome.",
+        "Shortly after graduation, I started working in Manhattan. I started as a Media Analyst at Union Square Media Group where I ran campaigns, conducted A/B testing, and dug for the insights that media buyers actually used.",
+        "Then I moved to Vizeum, serving as a Portfolio Analyst on the Anheuser-Busch InBev account. I helped to manage and track a $500 million media budget on behalf of one of the biggest brands in the world. I helped launch the global media platform and onboard every buying team onto it. Each media buy was logged with its brand, its goals and its expected outcome.",
       ],
       facts: ["$500M media budget", "Global platform rollout", "Investment tools adopted agency-wide"],
     },
     {
       id: "mediacom",
       world: "WORLD 1-3",
-      title: "Mediacom",
+      title: "Mediacom (Now EssenceMediacom)",
       role: "Global Strategy & Ops → Global PM, Technology & Automation",
       years: "2018 – 2021",
       span: 0.19,
@@ -53,10 +54,10 @@ const CAREER = {
         deco: "office",
       },
       narration: [
-        "A bigger dungeon: a global media agency. In Global Strategy & Operations I was account lead for spend reporting and forecasting, supervising regional leads and working with the strategy director on the client CMO's initiatives.",
-        "Then I leveled up to Global PM, Technology & Automation. The headline build: a computer-vision product that predicted how banner and video ads would perform, so advertisers could tune logo placement, color, text timing and cut pacing before spending a dollar. Boss defeated: a global portfolio rationalization.",
+        "A bigger opportunity to grow my skill set emerged: a global media agency. In Global Strategy & Operations I was account lead for spend reporting and forecasting for the Hilton Hotels account. I supervised regional leads and worked with the strategy director on the Hilton CMO's special projects.",
+        "I was then promoted diagonally into a Global Project Manager for Technology & Automation. My headline build was a computer-vision product that predicted how banner and video ads would perform. It helped advertisers tune logo placement, color, text timing and cut pacing before spending a dollar.",
       ],
-      facts: ["Computer-vision ad scoring", "Salesforce data architecture", "Portfolio rationalization", "CSM 2020"],
+      facts: ["Computer-vision ad scoring", "Salesforce data architecture", "Scoping & discovery"],
     },
     {
       id: "twitter",
@@ -71,10 +72,10 @@ const CAREER = {
         deco: "city",
       },
       narration: [
-        "The blue-bird city level. I came in as a contractor behind Twitter Flight School, teaching advertisers how to use the ad products, and was converted to full-time. Best manager of my career — \"help is not coming\" and \"I empower you, I empower you, I empower you\" have stuck with me ever since.",
-        "I pitched product ideas for Tweets themselves, and one shipped to every user: moving the bookmark button out of the ellipsis menu and into the interface. Heat-map analysis drove a 1,000%+ lift in meaningful link clicks, and new agile processes cut development time 40%.",
+        "A dream come true — I was finally at a tech-first company. I came in as a contractor supporting Twitter Flight School, providing the infrastructure to teach advertisers how to use Twitter's ad products. I was shortly converted to a full-time employee. I conducted a heat-map analysis and made UX improvements that drove a 1,000%+ lift in meaningful link clicks, and established new agile processes that cut development time 40%.",
+        "I grew into a platform manager position and contributed to some scaled launches. I pitched product ideas for Tweets themselves, and one shipped to every user — moving the bookmark button out of the ellipsis menu and into the interface.",
       ],
-      facts: ["Bookmark button, shipped to all users", "+1,000% link clicks", "-40% dev time", "First a11y initiative"],
+      facts: ["Bookmark button shipped to all users", "-40% dev time", "Automated strike removal process via APIs"],
     },
     {
       id: "jpmc",
@@ -89,8 +90,8 @@ const CAREER = {
         deco: "wallstreet",
       },
       narration: [
-        "The castle level. I shape AI strategy for digital assistants reaching nearly 100 million customers, and I'm the primary point of contact for external partners including Apple and Google.",
-        "I automated executive reporting with agentic workflows and MCP integrations, defined operating models for agentic development teams from a blank page, and drove 30% efficiency gains across the digital product organization. Achievement unlocked: the Chase Spotlight Award.",
+        "This is where I'm at now! I currently shape AI strategy for digital assistants that reach nearly 100 million customers. In my previous role, I was the primary point of contact for external partners including Apple and Google on all things concerning digital wallets.",
+        "I LOVE to build and implement new solutions. I recently automated executive reporting with agentic workflows and MCP integrations, defined operating models for agentic development teams from a blank page, and drove 30% efficiency gains across the digital product organization.",
       ],
       facts: ["~100M customers", "Agentic + MCP workflows", "30% efficiency gains", "Apple & Google partner"],
     },
@@ -98,8 +99,8 @@ const CAREER = {
       id: "finale",
       world: "FLAG",
       title: "What's next?",
-      role: "Ask my digital twin anything",
-      years: "20??",
+      role: "Ask my digital twin anything — he'll try to answer on my behalf!",
+      years: "",
       span: 0.10,
       theme: {
         skyTop: "#0d1b2a", skyBottom: "#415a77",
@@ -107,8 +108,8 @@ const CAREER = {
         deco: "flag",
       },
       narration: [
-        "Since my first technical implementation project, every move I've made has been a deliberate step closer to technology and to where the real work gets done. Next: helping guide product vision at a tech-focused company, close to both the customers and the engineers.",
-        "The run isn't over — click on me any time to ask my digital twin about any role here, a specific project, or anything a résumé doesn't cover.",
+        "Since my first technical implementation project, every move I've made has been a deliberate step closer to technology and to where the real work gets done. Next, I hope to help guide product vision at a tech-focused company, close to both the customers and the engineers.",
+        "Let's get to know each other — click on me any time to ask my digital twin about any role here, a specific project, or anything a resume doesn't cover. If you prefer the real thing, you can reach out to me via email and I'll respond as soon as I can!",
       ],
       facts: [],
     },

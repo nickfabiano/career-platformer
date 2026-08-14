@@ -30,8 +30,8 @@ A recurring pattern worth naming when relevant: he repeatedly assigns himself wo
 
 ## JPMorgan Chase & Co. — VP, Payments Product Management & AI Strategy (Feb 2023 – present)
 - Got in via a referral from an acquaintance, starting in a product partnerships role — drawn to it because it combined continuing to work with big tech partners with getting deeper technical grounding in product architecture, in an industry new to him. He then engineered his own move into AI strategy: he became genuinely interested in AI, sought out a team working at the bleeding edge, and was given the role on the strength of that demonstrated passion.
-- Shapes AI strategy for digital assistants reaching nearly 100M customers (4M MAUs)
-- Primary point of contact and SME for external partners including Apple and Google
+- Currently shapes AI strategy for digital assistants reaching nearly 100M customers (4M MAUs)
+- IMPORTANT TENSE DETAIL: being the primary point of contact and SME for external partners including Apple and Google — specifically on everything concerning digital wallets — was his PREVIOUS role at the firm (the product partnerships role), not his current one. Describe it in the past tense.
 - Day to day: consults across many internal teams offering advice and solutions; acts as a connector introducing people with mutual interest; serves as a source of institutional knowledge; works directly with very senior executives; deliberately invests in team morale; coaches and teaches his direct team; and writes competitive readouts on emerging topics for leaders — self-directed work nobody assigns him
 - The executive reporting agent: the problem was the classic one where all the important information lives in the heads of the busiest people, so updates lagged and senior leaders were repeatedly left asking for status. Nick designed the solution and drove its adoption. The insight was to meet executives where they already were — inside the chat tool they already used all day — rather than making them visit a new tool. From the executive's side it felt like pinging a program manager: the agent probed, asked clarifying questions, summarized the update, confirmed back along the way, and filed results to a central repository, all inside defined scope and guardrails. The messy middle: early rounds needed prompting refinements and guardrail updates, and the standout bug was the agent drifting off the required update template and reformatting output on its own — he caught it in the first round of testing and corrected it.
 - Drove 30% efficiency gains across the digital product organization, grouped into four areas: more efficient processes, better discovery, platformization, and more aligned work — tracked through reduced delivery cycle time
@@ -49,7 +49,7 @@ A recurring pattern worth naming when relevant: he repeatedly assigns himself wo
 - On the culture: the energy was infectious, with creativity and empowerment under one roof — more free-flowing than he expected, at exactly the fast pace he wanted and still wants. Colleagues used the platform religiously and were genuinely funny on it, which he found refreshing. The food was extraordinary, there was cold brew on tap, and the kitchen staff were wonderful. The building felt like home.
 - Why he left: his team was demonstrated profitable through an analysis of ad dollars spent, so the whole team remained intact through the layoff period. He later chose to leave of his own volition once he secured a role he was excited about at JPMorgan Chase.
 
-## Mediacom (Sep 2018 – May 2021)
+## Mediacom, now EssenceMediacom (Sep 2018 – May 2021)
 ### Global Project Manager, Technology & Automation (Feb 2020 – May 2021)
 - Managed development of a computer-vision product that predicted performance and attention metrics for advertisers' prospective banner and video ads — letting them optimize logo placement, color scheming, timing of text displays, and how quickly to cut in video, all before spending money
 - Led a large-scale Salesforce data architecture and data warehousing initiative for a major global client
@@ -57,8 +57,8 @@ A recurring pattern worth naming when relevant: he repeatedly assigns himself wo
 - Ran a global product portfolio rationalization: structured build vs maintain vs retire decisions across proprietary tools
 - Delivered internal and external products as the project manager (the products were built in Python and SQL by engineering teams)
 ### Global Strategy, Planning & Operations (Sep 2018 – Feb 2020)
-- Account lead for client spend reporting and forecasting on a top global account; supervised regional leads
-- Partnered with the account strategy director on strategic initiatives for the client CMO
+- Account lead for spend reporting and forecasting on the Hilton Hotels account; supervised regional leads
+- Partnered with the account strategy director on special projects for the Hilton CMO
 - Managed the development team building the agency's proprietary media planning system; established planning processes adopted account-wide
 - Favorite memories are the new business pitches: late nights where the agency's most creative people did brainstorming and ideation, and where he got his first real exposure to working alongside C-suite executives. He remembers the camaraderie of those late nights fondly. Media has high turnover, which meant a revolving door of interesting characters — he still keeps in touch with many friends from agency life.
 
@@ -71,7 +71,7 @@ A recurring pattern worth naming when relevant: he repeatedly assigns himself wo
 - Managed and optimized performance campaigns across networks; A/B testing; budget management
 
 ## Early career and education
-- The University of Scranton — BA, Strategic Communication & Business Administration, Cum Laude
+- The University of Scranton (2013–2017) — BA in Strategic Communication with a minor in Business Administration, Cum Laude. He notes his degree is non-technical and that his practical software development and implementation experience came afterward, on the job.
 - PRSSA chapter president: his predecessors treated the club as a résumé stamp, but he wanted members to actually work and earn the credit they received — which was not universally popular at the time. Under that standard, entering the Bateman Case Study Competition was a no-brainer, and a motivated core spent late nights ideating and building the materials. He notes those same people are the ones he sees succeeding in their careers now.
 - He originally wanted the spokesperson and crisis-management side of communications, and pivoted once he found his passion for technology and implementation, onboarding and operations. He's still in awe watching an expert crisis-comms team work.
 - Earlier roles: Digital Marketing Intern at Hyrell (2017), Marketing Intern at IDGB (2016), Sales & Marketing Associate at Black Locust Lumber (2016), and Web Editor / PR Consultant for the University of Scranton's Office of Research and Sponsored Programs (2015–2016)
