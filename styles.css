@@ -254,24 +254,24 @@ body.chat-open #story .card { pointer-events: none; }
   .card {
     width: min(600px, 94vw);
     margin: 0 auto;
-    padding: 14px 16px;
+    padding: 11px 13px;
     top: 3vh;
-    max-height: 58vh;
+    max-height: 60vh;   /* character starts at 66vh — leaves a 3vh gap */
     overflow: hidden;
   }
-  .card h2 { font-size: min(15px, 2.0vh); line-height: 1.4; }
-  .card .role { font-size: min(19px, 2.4vh); }
-  .card .years { font-size: min(17px, 2.1vh); margin-bottom: 8px; }
-  .card p { font-size: min(18px, 2.3vh); line-height: 1.28; margin-bottom: 7px; }
-  .card .world-tag { font-size: min(9px, 1.3vh); margin-bottom: 7px; }
-  .card .facts { gap: 6px; margin-top: 9px; }
-  .card .fact { font-size: min(7.5px, 1.1vh); padding: 5px 6px; border-width: 2px; }
+  .card h2 { font-size: min(14px, 1.85vh); line-height: 1.35; margin-bottom: 4px; }
+  .card .role { font-size: min(17px, 2.15vh); }
+  .card .years { font-size: min(15px, 1.9vh); margin-bottom: 6px; }
+  .card p { font-size: min(16px, 2.02vh); line-height: 1.22; margin-bottom: 5px; }
+  .card .world-tag { font-size: min(8px, 1.15vh); margin-bottom: 5px; }
+  .card .facts { gap: 5px; margin-top: 7px; }
+  .card .fact { font-size: min(7px, 1.0vh); padding: 4px 5px; border-width: 2px; }
 }
 
 @media (max-width: 600px) {
   .hud-name { font-size: 9px; }
   .hud-btn { font-size: 7px; padding: 6px 7px; }
-  .card { padding: 12px 13px; max-height: 56vh; }
+  .card { padding: 10px 11px; }
 }
 
 /* Short landscape phones: almost no vertical room, so trim harder still */
