@@ -72,10 +72,10 @@ const CAREER = {
         deco: "city",
       },
       narration: [
-        "A dream come true — I was finally at a tech-first company. I came in as a contractor supporting Twitter Flight School, providing the infrastructure to teach advertisers how to use Twitter's ad products. I was shortly converted to a full-time employee. I conducted a heat-map analysis and made UX improvements that drove a 1,000%+ lift in meaningful link clicks, and established new agile processes that cut development time 40%.",
-        "I grew into a platform manager position and contributed to some scaled launches. I pitched product ideas for Tweets themselves, and one shipped to every user — moving the bookmark button out of the ellipsis menu and into the interface.",
+        "A dream come true — I was finally at a tech-first company. I came in as a contractor supporting Twitter Flight School, building the infrastructure that taught advertisers how to use Twitter's ad products, and was quickly converted to full-time.",
+        "I grew into platform manager and contributed to scaled launches. Heat-map analysis and UX changes drove a 1,000%+ lift in meaningful link clicks, and new agile processes cut development time 40%. I also pitched product ideas for Tweets themselves, and one shipped to every user — moving the bookmark button out of the ellipsis menu and into the interface.",
       ],
-      facts: ["Bookmark button shipped to all users", "-40% dev time", "Automated strike removal process via APIs"],
+      facts: ["Bookmark button shipped to all users", "-40% dev time", "API-driven strike removal"],
     },
     {
       id: "jpmc",
