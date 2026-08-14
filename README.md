@@ -1,5 +1,7 @@
 # Nick Fabiano — Career: The Game
 
+**Live: [hirefabs.com](https://hirefabs.com)**
+
 A scroll-driven, old-school pixel platformer that plays through Nick's career, with a
 Claude-powered "digital twin" you can chat with by clicking the character.
 

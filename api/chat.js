@@ -136,7 +136,7 @@ export default async function handler(req, res) {
       headers: {
         Authorization: `Bearer ${process.env.OPENROUTER_API_KEY}`,
         "Content-Type": "application/json",
-        "HTTP-Referer": "https://career-platformer.vercel.app",
+        "HTTP-Referer": "https://hirefabs.com",
         "X-Title": "Nick Fabiano Career Platformer",
       },
       body: JSON.stringify({
