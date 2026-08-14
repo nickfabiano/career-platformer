@@ -802,9 +802,17 @@
   window.addEventListener("resize", () => { resize(); computeMap(); updateScroll(); });
   resize();
 
+  // Ground line. On narrow/portrait screens the narration card has to be
+  // centered rather than beside the character, so the ground drops lower and the
+  // character stands further down the screen, clearing the card above it.
+  function groundY() {
+    const portrait = window.innerWidth / window.innerHeight < 0.85;
+    return Math.round(H * (portrait ? 0.90 : 0.84));
+  }
+
   // ---- Character position (screen space) ----
   function charRect() {
-    const gy = Math.round(H * 0.84);
+    const gy = groundY();
     const cw = SPRITE_W * PX, chh = SPRITE_ROWS * PX;
     const cx = Math.round(W * 0.32) - cw / 2;
     const bob = moving > 0.05 ? Math.round(Math.sin(walkPhase * 2) * 3) : 0;
@@ -814,7 +822,7 @@
   // ---- Main render loop ----
   function render(tms) {
     const t = tms / 1000;
-    const gy = Math.round(H * 0.84);
+    const gy = groundY();
 
     // camera movement → walk animation
     const d = camX - lastCamX;

@@ -247,24 +247,35 @@ body.chat-open #story .card { pointer-events: none; }
 #chat-send:disabled { opacity: 0.5; cursor: default; }
 
 /* Narrow screens: the card can't sit beside the character, so it goes back to
-   centered — but shorter, so the character still shows below it. */
+   centered — pinned to the top and height-capped, while game.js drops the ground
+   line to 90% so the character stands below the card instead of behind it.
+   Type is sized in vh as well as px so a long blurb can't push past the cap. */
 @media (max-width: 900px) {
   .card {
     width: min(600px, 94vw);
     margin: 0 auto;
-    padding: 16px 18px;
-    top: 5vh;
+    padding: 14px 16px;
+    top: 3vh;
+    max-height: 58vh;
+    overflow: hidden;
   }
-  .card h2 { font-size: clamp(12px, 3.4vw, 16px); }
-  .card .role { font-size: 19px; }
-  .card .years { font-size: 17px; }
-  .card p { font-size: 18px; margin-bottom: 8px; }
-  .card .fact { font-size: 7px; padding: 5px 6px; }
+  .card h2 { font-size: min(15px, 2.0vh); line-height: 1.4; }
+  .card .role { font-size: min(19px, 2.4vh); }
+  .card .years { font-size: min(17px, 2.1vh); margin-bottom: 8px; }
+  .card p { font-size: min(18px, 2.3vh); line-height: 1.28; margin-bottom: 7px; }
+  .card .world-tag { font-size: min(9px, 1.3vh); margin-bottom: 7px; }
+  .card .facts { gap: 6px; margin-top: 9px; }
+  .card .fact { font-size: min(7.5px, 1.1vh); padding: 5px 6px; border-width: 2px; }
 }
 
 @media (max-width: 600px) {
   .hud-name { font-size: 9px; }
   .hud-btn { font-size: 7px; padding: 6px 7px; }
-  .card { padding: 14px 14px; }
-  .card p { font-size: 17px; }
+  .card { padding: 12px 13px; max-height: 56vh; }
+}
+
+/* Short landscape phones: almost no vertical room, so trim harder still */
+@media (max-height: 480px) {
+  .card { top: 2vh; max-height: 62vh; padding: 10px 12px; }
+  .card p { font-size: min(16px, 2.6vh); }
 }
